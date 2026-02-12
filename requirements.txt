@@ -1,0 +1,28 @@
+# Computer Vision
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow>=10.0.0
+
+# LLM Fine-tuning
+transformers>=4.40.0
+peft>=0.12.0
+datasets>=2.19.0
+accelerate>=0.30.0
+bitsandbytes>=0.43.0
+
+# Local LLM Inference
+onnxruntime>=1.18.0
+
+# Dashboard
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# Data
+pandas>=2.1.0
+numpy>=1.24.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0

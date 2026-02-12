@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.env
+models/*.pt
+models/*.onnx
+models/*.safetensors
+models/finetuned_llm/
+data/training_data/
+data/sample_images/
+*.egg-info/
+dist/
+build/
+.streamlit/
+wandb/
+runs/
