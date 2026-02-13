@@ -116,7 +116,7 @@ cv-document-classifier/
 │   └── llm_analyzer.py        # Local LLM fine-tuning and inference
 ├── dashboard/
 │   ├── app.py                 # Streamlit entry point
-│   └── pages/
+│   └── views/
 │       ├── classify_page.py   # Image upload and classification
 │       ├── metrics_page.py    # Training history and evaluation
 │       └── llm_page.py        # Local LLM chat interface
